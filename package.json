@@ -1,0 +1,6 @@
+{
+  "name": "simple-website",
+  "scripts": {
+    "start": "bun run index.ts"
+  }
+}
